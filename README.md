@@ -19,3 +19,5 @@ Item    |Value |Quantity
 Computer|16000 |3
 Phon    |12    |2
 Pipe    |1     |1
+
+пр
